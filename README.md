@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة meggie_statistics للغة APL
 
 مكتبة meggie_statistics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `meggie_statistics`.
